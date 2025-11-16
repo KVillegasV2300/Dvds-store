@@ -1,0 +1,166 @@
+<!-- Villegas velazquez Kevin Fernando 5IV7 -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto de Venta - DVDs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fanaticos del cine</h1>
+    <section class="hero" role="img" aria-label="Hero - DVDs">
+        <h1>Venta de DVDs</h1>
+    </section>
+
+    <main class="catalog">
+        <!-- Plantilla de categoría -->
+        <section class="category" id="infantiles">
+            <h2>Infantiles</h2>
+            <div class="grid">
+                        <article class="dvd">
+                            <img class="dvd-cover" src="img/dvd_toy.jpg" alt="Portada - Toy Story (1995)">
+                            <h3>Toy Story (1995)</h3>
+                            <p class="price">$120</p>
+                            <input class="quantity" type="number" min="1" value="1">
+                            <button onclick="addToCart('Toy Story (1995)', 120)">Agregar al carrito</button>
+                        </article>
+                        <article class="dvd">
+                            <img class="dvd-cover" src="img/dvd_shrek.jpg" alt="Portada - Shrek (2001)">
+                            <h3>Shrek (2001)</h3>
+                            <p class="price">$130</p>
+                            <input class="quantity" type="number" min="1" value="1">
+                            <button onclick="addToCart('Shrek (2001)', 130)">Agregar al carrito</button>
+                        </article>
+                        <article class="dvd">
+                            <img class="dvd-cover" src="img/dvd_nemo.jpg" alt="Portada - Buscando a Nemo (2003)">
+                            <h3>Buscando a Nemo (2003)</h3>
+                            <p class="price">$110</p>
+                            <input class="quantity" type="number" min="1" value="1">
+                            <button onclick="addToCart('Buscando a Nemo (2003)', 110)">Agregar al carrito</button>
+                        </article>
+            </div>
+        </section>
+
+        <section class="category" id="terror">
+            <h2>Terror</h2>
+            <div class="grid">
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd-exor.webp" alt="Portada - El Exorcista (1973)">
+                    <h3>El Exorcista (1973)</h3>
+                    <p class="price">$150</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('El Exorcista (1973)', 150)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd_resplandor.jpg" alt="Portada - El Resplandor (1980)">
+                    <h3>El Resplandor (1980)</h3>
+                    <p class="price">$140</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('El Resplandor (1980)', 140)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd_halloween.jpg" alt="Portada - Halloween (1978)">
+                    <h3>Halloween (1978)</h3>
+                    <p class="price">$160</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Halloween (1978)', 160)">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="category" id="accion">
+            <h2>Acción</h2>
+            <div class="grid">
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd-matar.webp" alt="Portada - Duro de Matar (1988)">
+                    <h3>Duro de Matar (1988)</h3>
+                    <p class="price">$180</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Duro de Matar (1988)', 180)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd_john.jpg" alt="Portada - John Wick (2014)">
+                    <h3>John Wick (2014)</h3>
+                    <p class="price">$175</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('John Wick (2014)', 175)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd_max.jpg" alt="Portada - Mad Max: Furia en el Camino (2015)">
+                    <h3>Mad Max: Furia en el Camino (2015)</h3>
+                    <p class="price">$190</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Mad Max: Furia en el Camino (2015)', 190)">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="category" id="ciencia-ficcion">
+            <h2>Ciencia Ficción</h2>
+            <div class="grid">
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd_runner.jpg" alt="Portada - Blade Runner (1982)">
+                    <h3>Blade Runner (1982)</h3>
+                    <p class="price">$200</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Blade Runner (1982)', 200)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd-matrix.jpg" alt="Portada - Matrix (1999)">
+                    <h3>Matrix (1999)</h3>
+                    <p class="price">$210</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Matrix (1999)', 210)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd-inter.webp" alt="Portada - Interestelar (2014)">
+                    <h3>Interestelar (2014)</h3>
+                    <p class="price">$205</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Interestelar (2014)', 205)">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="category" id="experimental">
+            <h2>Experimental</h2>
+            <div class="grid">
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd-odisea.jpg" alt="Portada - 2001: Odisea del Espacio (1968)">
+                    <h3>2001: Odisea del Espacio (1968)</h3>
+                    <p class="price">$160</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('2001: Odisea del Espacio (1968)', 160)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/dvd-erase.jpg" alt="Portada - Eraserhead (1977)">
+                    <h3>Eraserhead (1977)</h3>
+                    <p class="price">$150</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Eraserhead (1977)', 150)">Agregar al carrito</button>
+                </article>
+                <article class="dvd">
+                    <img class="dvd-cover" src="img/D_dvd-koya.webp" alt="Portada - Koyaanisqatsi (1982)">
+                    <h3>Koyaanisqatsi (1982)</h3>
+                    <p class="price">$170</p>
+                    <input class="quantity" type="number" min="1" value="1">
+                    <button onclick="addToCart('Koyaanisqatsi (1982)', 170)">Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Carrito -->
+    <aside class="cart">
+        <h2>Carrito de Compras</h2>
+        <ul id="cartItems"></ul>
+        <p id="total">Total: $0</p>
+    <button onclick="clearCart()" id="clearCartBtn">Vaciar Carrito</button>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
